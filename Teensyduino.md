@@ -46,4 +46,4 @@ This code is inside `void setup()` , where the code runs only once when the boar
 Finally, `void loop()` runs over and over again. The `digitalWrite` tells the pin to switch on and then off with the delays in there to make sure there's time between the two states.
 
 Once you've finished, plug in the teensyduino and press the upload button on the top.
-![Upload Button](http://imgur.com/a/sv17O)
+<blockquote class="imgur-embed-pub" lang="en" data-id="zn6CaGa"><a href="//imgur.com/zn6CaGa">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
