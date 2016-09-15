@@ -5,4 +5,6 @@ Teensyduino is a small microcontroller which will act as the brain of your robot
 
 2. [Teensyduino](http://www.pjrc.com/teensy/td_download.html) (follow the directions and make sure you've installed arduino and be sure to not have it running when you install)
 
-Open the arduino application and in the upper right click Tools->Board->Teensy LC
+Open the arduino application and in the upper right click Tools->Board->Teensy LC. This tells the arduino application which board we are using.
+
+Next, type
