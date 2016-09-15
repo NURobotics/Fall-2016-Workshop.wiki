@@ -7,4 +7,29 @@ Teensyduino is a small microcontroller which will act as the brain of your robot
 
 Open the arduino application and in the upper right click Tools->Board->Teensy LC. This tells the arduino application which board we are using.
 
-Next, type
+The teensyduino has a built-in light on it and our first program will be to turn the led light on and off at half second intervals.
+
+The code is shown below and also in the code section here on github.
+
+    const int flash_pin = 13;
+
+    void setup() {
+      pinMode(flash_pin, OUTPUT);
+    }
+
+    void loop() {
+      digitalWrite(flash_pin, HIGH);
+      delay(500);
+      digitalWrite(flash_pin, LOW);
+      delay(500);
+    }
+
+Let's break this down line by line.
+
+    void setup() {
+      pinMode(flash_pin, OUTPUT);
+    }
+
+This line declares flash_pin as a variable, sort of like a variable named x in math. It provides us a way to easily access the number 13 later in the program. The reason flash_pin is 13 is because the teensyduino board has a light hard wired to this pin. We can create more lights later with some hardware.
+
+This code is inside 'void setup()' , where the code runs only once when the board gets power. 
