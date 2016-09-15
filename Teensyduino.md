@@ -43,5 +43,5 @@ This code is inside `void setup()` , where the code runs only once when the boar
       delay(500);
     }
 
-Finally, `void loop()` runs over and over again. The digitalWrite tells the pin to switch on and then off with the delays in there to make sure there's time between the two states.
+Finally, `void loop()` runs over and over again. The `digitalWrite` tells the pin to switch on and then off with the delays in there to make sure there's time between the two states.
 
