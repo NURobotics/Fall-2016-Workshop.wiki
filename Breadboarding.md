@@ -2,6 +2,6 @@ Here is a breadboard. Every pin in the same row is electrically connected but ro
 
 ![](https://scontent.xx.fbcdn.net/v/t34.0-0/p280x280/14527596_1445094528842018_528032005_n.png?_nc_ad=z-m&oh=a73f7ec02d48428ec42bbaf1d090c7a4&oe=57F39D36)
 
-Next, we're going to connect the teensyduino to give our breadboard power and ground. Place the teensyduino inbetween the center rail so that each side is connected to separate parts of the breadboard. 
+Next, we're going to connect the teensyduino to give our breadboard power and ground. Place the teensyduino inbetween the center rail so that each side is connected to separate parts of the breadboard. Next strip some wire to connect the 5 volts pin of the teensyduino to the red vertical column. Convention usually uses the red for power and blue/black for ground.
 
 ![](https://scontent-ord1-1.xx.fbcdn.net/v/t34.0-12/14585425_10206836804311141_1167311216_n.jpg?oh=33c60e36996a8439ce6e257f273123b5&oe=57F3B63A)
