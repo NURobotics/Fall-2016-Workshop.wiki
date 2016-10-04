@@ -14,4 +14,4 @@ For our last breadboarding project, we are going to make a circuit that increase
 
 ![](http://i.imgur.com/TsCgutU.jpg)
 
-![](https://scontent-ord1-1.xx.fbcdn.net/v/t34.0-12/14568947_1773320416284723_1116473308_n.jpg?oh=941463d85f80c2b63987716a5a64ad55&oe=57F57032)
+![](http://i.imgur.com/fZAsaHt.jpg)
