@@ -24,6 +24,8 @@ The code is shown below and also in the code section here on github.
       delay(500);
     }
 
+***
+
 Let's break this down line by line.
 
     const int flash_pin = 13;
