@@ -14,4 +14,4 @@ For our last breadboarding project, we are going to make a circuit that increase
 
 ![](https://scontent.xx.fbcdn.net/v/t34.0-0/p280x280/14585455_1773319076284857_1206488355_n.jpg?_nc_ad=z-m&oh=9831242cf9c45a4231b1ff0e85606677&oe=57F5668A)
 
-![](https://scontent.xx.fbcdn.net/v/t34.0-0/p280x280/14568947_1773320416284723_1116473308_n.jpg?_nc_ad=z-m&oh=25603ea51fc4e58def85533007a436ba&oe=57F576B1)
+![](https://scontent-ord1-1.xx.fbcdn.net/v/t34.0-12/14568947_1773320416284723_1116473308_n.jpg?oh=941463d85f80c2b63987716a5a64ad55&oe=57F57032)
