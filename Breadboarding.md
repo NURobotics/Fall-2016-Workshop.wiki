@@ -8,7 +8,7 @@ Next, we're going to connect the teensyduino to give our breadboard power and gr
 
 We are now going to turn on an LED with a switch. The LED must be connected to a resistor and power/ground to complete the circuit. The resistor is there to prevent the LED from burning out. The switch links both rows together when pressed and allows current to flow.
 
-![](https://scontent-ord1-1.xx.fbcdn.net/v/t34.0-12/14569173_10206836831871830_1870163319_n.jpg?oh=28d328902ba358b4ec28c81828f3a5ce&oe=57F4126A)
+![](http://i.imgur.com/ky8lTwh.jpg)
 
 For our last breadboarding project, we are going to make a circuit that increases the output through an led based on the light levels of a phototransistor. 
 
