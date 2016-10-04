@@ -10,4 +10,6 @@ We are now going to turn on an LED with a switch. The LED must be connected to a
 
 ![](https://scontent-ord1-1.xx.fbcdn.net/v/t34.0-12/14569173_10206836831871830_1870163319_n.jpg?oh=28d328902ba358b4ec28c81828f3a5ce&oe=57F4126A)
 
-For our last breadboarding project, we are going to make a circuit that incr
+For our last breadboarding project, we are going to make a circuit that increases the output through an led based on the light levels of a phototransistor. 
+
+![](https://scontent-ord1-1.xx.fbcdn.net/v/t34.0-0/p280x280/14555734_1773318492951582_1539476128_n.jpg?oh=fb7426584a41f7274f61b82341aba6e8&oe=57F4FADD)
