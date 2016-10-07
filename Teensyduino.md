@@ -49,3 +49,5 @@ Finally, `void loop()` runs over and over again. The `digitalWrite` tells the pi
 
 Once you've finished, plug in the teensyduino and press the upload button on the top.
 ![](http://i.imgur.com/zn6CaGa.png)
+
+![](http://i.imgur.com/fZAsaHt.jpg)
