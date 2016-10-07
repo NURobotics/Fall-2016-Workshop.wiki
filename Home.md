@@ -6,7 +6,7 @@ Follow the following links to view instructions!
 
 # 2: [Teensyduino Setup](https://github.com/NURobotics/Fall-2016-Workshop/wiki/Teensyduino)
 
-    # 2.5 Teensyduino Continued
+# 2.5 Teensyduino Continued
 
 3: Laser Cutting
 
