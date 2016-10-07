@@ -14,4 +14,3 @@ For our last breadboarding project, we are going to make a circuit that increase
 
 ![](http://i.imgur.com/TsCgutU.jpg)
 
-<!-- ![](http://i.imgur.com/fZAsaHt.jpg) -->
