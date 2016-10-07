@@ -8,3 +8,5 @@ Follow the breadboarding below.
 
 Now that we have dealt with digital signals, we will deal with analog signals. Follow the breadboarding below to hook up the photoresistor to one of the analog-in pins and the LED to one of the PWM (pulse-width-module) pins.
 
+![](http://i.imgur.com/fZAsaHt.jpg)
+
