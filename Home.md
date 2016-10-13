@@ -8,10 +8,10 @@ Follow the following links to view instructions!
 
 # 2.5 [Teensyduino Continued](https://github.com/NURobotics/Fall-2016-Workshop/wiki/Teesnsyduino-Continued)
 
-3: Laser Cutting
+3: CAD & 3D Print
 
-4: CAD & 3D Print
+4: Laser Cutting
 
-5: Motor and Soldering
+5: Motors and Soldering
 
 6: Sensors
