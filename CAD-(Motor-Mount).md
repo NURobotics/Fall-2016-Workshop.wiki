@@ -13,6 +13,10 @@ Next, select one of the planes. For this part, it doesn't especially matter whic
 
 ![](http://i.imgur.com/xwnePog.png)
 
-Next, select the line option to create our shape.
+Next, select the line option to create our desired shape.
 
 ![](http://i.imgur.com/ogBTFH4.png)
+
+Draw in general the shape below. You can either dimension the segments before or after using the smart dimension tool.
+
+![](http://i.imgur.com/R6ZlWYi.png)
