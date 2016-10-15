@@ -1,7 +1,11 @@
 We're going to need a motor mount for our robot so we will use Solidworks and our 3d printers to make a piece!
 
-Here is the 2d side view of our part. (Disregard the line in the middle, we will delete it later)
+Here is the 2d side view of our part which we will make in sketch. (Disregard the line in the middle, we will delete it later)
 
 ![](http://i.imgur.com/Yh3y1dW.png)
 
-The first thing we're going to do is create a new part.
+The first thing we're going to do is create a new part. Then, in the bottom right hand corner, change the untis system to MMGS (the metric system).
+
+Next, we're going to create a sketch. Most parts are created by drawing a 2D sketch and then extruding or "pushing" it into 3D. 
+
+![](http://i.imgur.com/J2whtbi.png)
