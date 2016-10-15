@@ -24,6 +24,7 @@ Draw in general the shape below. You can either dimension the segments before or
 Extrude out 15 mm.
 
 ![](http://i.imgur.com/5u4PivU.png)
-The circles are 3.5 mm in diameter.
+The circles are 3.5 mm in diameter. (1.75 mm)
 ![](http://i.imgur.com/wUOuxXE.png)
 
+Create fillets of between 1.5 and 3 mm.
