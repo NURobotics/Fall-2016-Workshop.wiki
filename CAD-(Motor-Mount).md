@@ -9,3 +9,6 @@ The first thing we're going to do is create a new part. Then, in the bottom righ
 Next, we're going to create a sketch. Most parts are created by drawing a 2D sketch and then extruding or "pushing" it into 3D. 
 
 ![](http://i.imgur.com/J2whtbi.png)
+Next, select one of the planes. For this part, it doesn't especially matter which plane to select and the picture below shows the top plane.
+
+![](http://i.imgur.com/xwnePog.png)
