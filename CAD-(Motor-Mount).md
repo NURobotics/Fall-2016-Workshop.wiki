@@ -23,3 +23,5 @@ Draw in general the shape below. You can either dimension the segments before or
 
 ![](http://i.imgur.com/5u4PivU.png)
 
+![](http://i.imgur.com/wUOuxXE.png)
+
