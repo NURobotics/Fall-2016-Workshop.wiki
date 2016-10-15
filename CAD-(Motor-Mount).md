@@ -21,7 +21,9 @@ Draw in general the shape below. You can either dimension the segments before or
 
 ![](http://i.imgur.com/R6ZlWYi.png)
 
-![](http://i.imgur.com/5u4PivU.png)
+Extrude out 15 mm.
 
+![](http://i.imgur.com/5u4PivU.png)
+The circles are 3.5 mm in diameter.
 ![](http://i.imgur.com/wUOuxXE.png)
 
