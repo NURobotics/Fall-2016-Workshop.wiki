@@ -12,3 +12,7 @@ Next, we're going to create a sketch. Most parts are created by drawing a 2D ske
 Next, select one of the planes. For this part, it doesn't especially matter which plane to select and the picture below shows the top plane.
 
 ![](http://i.imgur.com/xwnePog.png)
+
+Next, select the line option to create our shape.
+
+![](http://i.imgur.com/ogBTFH4.png)
