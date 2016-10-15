@@ -20,3 +20,4 @@ Next, select the line option to create our desired shape.
 Draw in general the shape below. You can either dimension the segments before or after using the smart dimension tool.
 
 ![](http://i.imgur.com/R6ZlWYi.png)
+
