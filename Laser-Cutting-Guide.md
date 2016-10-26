@@ -1,0 +1,1 @@
+After you've obtained your dxf file, be sure to take 
