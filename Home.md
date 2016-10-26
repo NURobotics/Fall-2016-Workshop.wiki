@@ -8,7 +8,7 @@ Follow the following links to view instructions!
 
 # 2.5 [Teensyduino Continued](https://github.com/NURobotics/Fall-2016-Workshop/wiki/Teesnsyduino-Continued)
 
-3: CAD & 3D Print
+# 3: [CAD & 3D Print] https://github.com/NURobotics/Fall-2016-Workshop/wiki/CAD-(Motor-Mount)
 
 4: Laser Cutting
 
