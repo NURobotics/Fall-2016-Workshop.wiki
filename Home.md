@@ -10,7 +10,7 @@ Follow the following links to view instructions!
 
 # 3: [CAD & 3D Print](https://github.com/NURobotics/Fall-2016-Workshop/wiki/CAD-(Motor-Mount))
 
-4: Laser Cutting
+# 4: [Laser Cutting](https://github.com/NURobotics/Fall-2016-Workshop/wiki/Laser-Cutting-Guide)
 
 5: Motors and Soldering
 
