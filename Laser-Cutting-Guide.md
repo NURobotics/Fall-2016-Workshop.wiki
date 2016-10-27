@@ -29,6 +29,7 @@ Move the DXF picture into the top left hand corner of the laser template so the 
 This will make deleting the watermark a lot easier. Once the watermark is removed, you are ready to complete the next step.
 ![](http://i.imgur.com/cRqncNw.png | width=25)
 Go to file  print and make sure everything looks like the picture shown. Click preferences, go to the manual control tab, select the black color (color wont actual matter, just a name holder for the settings), and change the preferences to what we have shown. The ones you will need to change are boxed in green. It is also important to note that the settings for different materials can be found in the laminated book which is on the table where the computers are between the two laser cutters.
+![](http://i.imgur.com/EkfHFtZ.png | width=25)
 ![](http://i.imgur.com/Ef67XIy.png | width=25)
 
 
