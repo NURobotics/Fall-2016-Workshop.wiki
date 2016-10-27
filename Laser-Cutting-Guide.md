@@ -12,19 +12,23 @@ The laser cutter head must be a certain distance from the object it is cutting, 
 
 Okay, now onto the computer part. Open up the file called laser template which is part of the program called coraldraw.
 ![](http://i.imgur.com/WPP2o57.png | width=25)
-![](http://i.imgur.com/vfCkAEC.png | width=25)
+
 
  Once program starts, a pop up dialogue will prevent the program from opening. Just click “close” and the template will load. 
 ![](http://i.imgur.com/jNLHYto.png | width=25)
 
-At this point, drag your DXF file of the thing you want to laser cut onto the laser template file. 
+At this point, drag your DXF file of the thing you want to laser cut onto the laser template file. You may get a pop up like the second picture below. Select the units from which you made your DXF file (for us that is mm so metric).
 ![](http://i.imgur.com/yHZsx3F.png | width=25)
+![](http://i.imgur.com/vfCkAEC.png | width=25) 
 
 Move the DXF picture into the top left hand corner of the laser template so the part cuts where the wood is located. Then ungroup the design from the watermark in the bottom left corner of the DXF file.
 ![](http://i.imgur.com/W5Yjpnv.jpg | width=25)
+![](http://i.imgur.com/NDdvOYy.png | width=25)
+
 
 This will make deleting the watermark a lot easier. Once the watermark is removed, you are ready to complete the next step.
-Go to file  print and make sure everything looks like the picture shown. Click preferences
+![](http://i.imgur.com/cRqncNw.png | width=25)
+Go to file  print and make sure everything looks like the picture shown. Click preferences, go to the manual control tab, select the black color (color wont actual matter, just a name holder for the settings), and change the preferences to what we have shown. The ones you will need to change are boxed in green. It is also important to note that the settings for different materials can be found in the laminated book which is on the table where the computers are between the two laser cutters.
 ![](http://i.imgur.com/Ef67XIy.png | width=25)
 
 
