@@ -12,6 +12,6 @@ Follow the following links to view instructions!
 
 # 4: [Laser Cutting](https://github.com/NURobotics/Fall-2016-Workshop/wiki/Laser-Cutting-Guide)
 
-5: Motors and Soldering
+# 5: [Motors and Soldering](https://github.com/NURobotics/Fall-2016-Workshop/wiki/H-bridge-Code)
 
 6: Sensors
