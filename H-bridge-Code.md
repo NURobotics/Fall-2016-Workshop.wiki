@@ -1,6 +1,6 @@
 After receiving your h-bridge, break the male header pins so that there's the correct number of pins. Next, take the longer end and place it in the breadboard. Place the chip on top of the shorter pins and solder each pin.
 
-Next, place the chip on the middle of the breadboard and connect it to the teensy according to the following figure.
+Next, place the chip on the middle of the breadboard and connect it to the teensy according to the following figure. Ensure that mode is pulled to 5 volts for the program below to work.
 
 ![](http://i.imgur.com/k6Bv1xZ.jpg)
 
