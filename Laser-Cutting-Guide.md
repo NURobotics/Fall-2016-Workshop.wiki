@@ -4,7 +4,7 @@ The first thing you will want to do is place the sheet of wood in the top left h
 
 Check and see if the mirror/magnifier is in the machine. If not, go ask Scott (very politely or he will rip you apart – be sure to be wearing safety glasses). Once you have the piece, place it in the holder and tighten the screws located in the top right and bottom left hand corner. 
 
-![](http://i.imgur.com/ymaOrqu.jpg | width=25) 
+![](http://i.imgur.com/ymaOrqu.jpg) 
 ![](http://i.imgur.com/AFvE4vz.jpg | width=25)
 
 Check the air flow gauge to make sure there will be air flowing into the laser cutter.
